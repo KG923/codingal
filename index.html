@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"/>
+
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <style>
+        img{
+            width: 70px;
+            height: 50px;
+        }
+        nav a{
+          color: black;
+          text-decoration: none;
+        }
+       .everything{
+        display: flex;
+       }
+       #school{
+         height: 530px;
+         width: 500px;
+       }
+    </style>
+</head>
+<body>
+    <div>
+    <nav class="navbar navbar-expand">
+        <img src="data:image/webp;base64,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">
+        <a class="me-4" href="courses">Courses</a>
+        <a class="me-4" href="compititions">Competitions</a>
+         <a class="me-4"   href="camps">Camps</a>
+          <a class="me-4"    href="quizes">Quizes</a>
+           <a  class="mee-4"    href="Block">Block</a>
+           <h4 class="me-4">Login</h4>
+              <h4>Join class</h4>
+              <button style="transition: .5s;"     type="button" class="btn btn-outline-danger">Try a free lesson</button>
+    </nav>
+    </div>
+    <h1>Top-rated online programming, Coding & AI classes for kids to become the innovators of tomorrow</h1>
+      <ul>
+        <li>Engaging live video lessons</li>
+        <li>Learn from top-rated, world-class instructors</li>
+        <li>Boost confidence with measurable progress</li>
+      </ul>
+      <select name="" id="">
+        <option >Ghana </option>
+         <option >Nigeria</option>
+          <option >Canada </option>
+           <option >Sweden </option>
+            <option >Ghana </option>
+             <option >china</option>
+              <option >south korea</option>
+               <option >Japan </option>
+      </select>
+     
+      <div class="everything" >
+        <div class="in">
+      <input   type="search" id="Search" placeholder="+233">   
+      <button     class="btn btn-danger"   type="button">Try a free lesson</button>
+    
+      
+      <p>Join 1000+ students who took a lesson in the last 24 hours!</p>
+      </div>
+       
+      <img id="school" src="https://fastly.codingal.com/images/home/first-fold/hero-banner-IN.png?auto=webp&width=600">
+    
+    
+      </div>
+      <div style="display: flex;" class="num">
+        <div class="m">
+            <h4>1 MILLION+ </h4>
+            <P>STUDENTS</P>
+        </div>
+        <div class="m">
+            <h4>135+</h4>
+            <p>Countries</p>
+        </div>
+        <div class="m">
+            <img src="https://fastly.codingal.com/images/common/partners/google-medium.png?auto=webp&width=60">
+
+            <p><i class="ri-star-fill"></i> <i class="ri-star-fill"></i> <i class="ri-star-fill"></i> <i class="ri-star-fill"></i> <i class="ri-star-fill"></i></p>
+        </div>
+      </div>
+       <div style="display:flex; gap:20px; flex-wrap:wrap; justify-content:center;">
+
+    <!-- CARD 1 -->
+    <div style="width:420px; background:white; border:1px solid #ddd; border-radius:10px; overflow:hidden;">
+
+      <div style="position:relative;">
+        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop"
+             style="width:100%; height:220px; object-fit:cover;">
+
+        <div style="position:absolute; top:10px; left:10px; background:red; color:white; padding:10px 12px; font-weight:bold; border-radius:0 0 6px 6px;">
+          AI
+        </div>
+
+        <div style="position:absolute; top:10px; right:10px; background:rgba(255,255,255,0.8); padding:5px 10px; border-radius:20px; font-size:14px;">
+          Age 5-15
+        </div>
+
+        <div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); background:white; width:70px; height:70px; border-radius:50%; text-align:center; line-height:70px; font-size:30px;">
+          ▶
+        </div>
+      </div>
+
+      <div style="padding:20px;">
+
+        <h1 style="font-size:24px; margin-top:0;">
+          AI & Coding Grandmaster: Master Coding Skills
+        </h1>
+
+        <div style="display:flex; justify-content:space-between; margin-bottom:15px; color:#444;">
+
+          <div>🎓 Grade 1-10</div>
+          <div>📄 350+ Activities</div>
+
+        </div>
+
+        <div style="display:flex; justify-content:space-between; margin-bottom:20px; color:#444;">
+
+          <div>📚 144 Lessons</div>
+          <div>⏰ 12-18 months</div>
+
+        </div>
+
+        <p style="font-size:18px; line-height:1.6; color:#444;">
+          Explore 144 interactive lessons to become a master of AI and coding.
+          Choose a guided path or personalize your journey.
+        </p>
+
+        <h2 style="margin-top:30px;">Learning outcomes</h2>
+
+        <div style="margin-top:15px; color:#444; line-height:2; font-size:18px;">
+          ✔ Build apps, games, and websites <br>
+          ✔ Master AI and coding skills <br>
+          ✔ Engage in project-based learning <br>
+          ✔ Earn an AI & Coding Grandmaster certificate
+        </div>
+
+        <div style="text-align:center; margin-top:30px;">
+          <a href="#"
+             style="text-decoration:none; color:#ff5a3d; font-size:18px; font-weight:bold;">
+             Download curriculum ⬇
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+
+
+
+
+    <!-- CARD 2 -->
+    <div style="width:420px; background:white; border:1px solid #ddd; border-radius:10px; overflow:hidden;">
+
+      <div style="position:relative;">
+        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1200&auto=format&fit=crop"
+             style="width:100%; height:220px; object-fit:cover;">
+
+        <div style="position:absolute; top:10px; left:10px; background:red; color:white; padding:10px 12px; font-weight:bold; border-radius:0 0 6px 6px;">
+          AI
+        </div>
+
+        <div style="position:absolute; top:10px; right:10px; background:rgba(255,255,255,0.8); padding:5px 10px; border-radius:20px; font-size:14px;">
+          Age 5-17
+        </div>
+
+        <div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); background:white; width:70px; height:70px; border-radius:50%; text-align:center; line-height:70px; font-size:30px;">
+          ▶
+        </div>
+      </div>
+
+      <div style="padding:20px;">
+
+        <h1 style="font-size:24px; margin-top:0;">
+          AI & Coding Prodigy: Code Like a Pro
+        </h1>
+
+        <div style="display:flex; justify-content:space-between; margin-bottom:15px; color:#444;">
+
+          <div>🎓 Grade 1-12</div>
+          <div>📄 184+ Activities</div>
+
+        </div>
+
+        <div style="display:flex; justify-content:space-between; margin-bottom:20px; color:#444;">
+
+          <div>📚 96 Lessons</div>
+          <div>⏰ 9-12 months</div>
+
+        </div>
+
+        <p style="font-size:18px; line-height:1.6; color:#444;">
+          A 96-lesson curriculum for kids and teens to master AI,
+          coding, and real-world applications through projects.
+        </p>
+
+        <h2 style="margin-top:30px;">Learning outcomes</h2>
+
+        <div style="margin-top:15px; color:#444; line-height:2; font-size:18px;">
+          ✔ Learn to code like a pro <br>
+          ✔ Create amazing apps and games <br>
+          ✔ Earn an AI & Coding Prodigy certificate <br>
+          ✔ Master problem-solving skills
+        </div>
+
+        <div style="text-align:center; margin-top:30px;">
+          <a href="#"
+             style="text-decoration:none; color:#ff5a3d; font-size:18px; font-weight:bold;">
+             Download curriculum ⬇
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+
+
+
+
+    <!-- CARD 3 -->
+    <div style="width:420px; background:white; border:1px solid #ddd; border-radius:10px; overflow:hidden;">
+
+      <div style="position:relative;">
+        <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?q=80&w=1200&auto=format&fit=crop"
+             style="width:100%; height:220px; object-fit:cover;">
+
+        <div style="position:absolute; top:10px; left:10px; background:red; color:white; padding:10px 12px; font-weight:bold; border-radius:0 0 6px 6px;">
+          AI
+        </div>
+
+        <div style="position:absolute; top:10px; right:10px; background:rgba(255,255,255,0.8); padding:5px 10px; border-radius:20px; font-size:14px;">
+          Age 5-17
+        </div>
+
+        <div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); background:white; width:70px; height:70px; border-radius:50%; text-align:center; line-height:70px; font-size:30px;">
+          ▶
+        </div>
+      </div>
+
+      <div style="padding:20px;">
+
+        <h1 style="font-size:24px; margin-top:0;">
+          AI & Coding Champion: Learn to Code
+        </h1>
+
+        <div style="display:flex; justify-content:space-between; margin-bottom:15px; color:#444;">
+
+          <div>🎓 Grade 1-12</div>
+          <div>📄 50+ Activities</div>
+
+        </div>
+
+        <div style="display:flex; justify-content:space-between; margin-bottom:20px; color:#444;">
+
+          <div>📚 48 Lessons</div>
+          <div>⏰ 4-6 months</div>
+
+        </div>
+
+        <p style="font-size:18px; line-height:1.6; color:#444;">
+          Kickstart AI & coding for kids and teens with fun lessons
+          and hands-on projects that build skills and creativity.
+        </p>
+
+        <h2 style="margin-top:30px;">Learning outcomes</h2>
+
+        <div style="margin-top:15px; color:#444; line-height:2; font-size:18px;">
+          ✔ Kickstart your AI & coding journey <br>
+          ✔ Build amazing apps, games, & websites <br>
+          ✔ Earn an AI & Coding Champion Certificate <br>
+          ✔ Unlock problem-solving superpowers
+        </div>
+
+        <div style="text-align:center; margin-top:30px;">
+          <a href="#"
+             style="text-decoration:none; color:#ff5a3d; font-size:18px; font-weight:bold;">
+             Download curriculum ⬇
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</html>
